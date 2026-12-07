@@ -1,0 +1,135 @@
+{
+  "name": "laravelcpp/packages",
+  "packages": {
+    "illuminate/auth": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/database": "*",
+        "illuminate/http": "*",
+        "illuminate/session": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/auth.zip",
+      "sha256": "244074d90468d230dfa43b2bb92c766721274b427ddf04313c0f3c6735a2049e"
+    },
+    "illuminate/config": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/config.zip",
+      "sha256": "8c3b7a4220ef23e10566d7f102069783099fa38983240146a17fe61d5773e59f"
+    },
+    "illuminate/container": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/container.zip",
+      "sha256": "abcac9edf0bbd9ccc2e6936d8801de940138c1ef6bb5644683297c8fcc1e7580"
+    },
+    "illuminate/contracts": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/http": "*"
+      },
+      "dist": "dist/illuminate/contracts.zip",
+      "sha256": "a85fc449e86117f1de828ec4bf782f0bd13df7a67d9a1e89490da6c0bacf3143"
+    },
+    "illuminate/database": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/database.zip",
+      "sha256": "2b1d57f0548f62886ec8f0a28fd7fe28e8a90194e83864e205913973ca40b0ea"
+    },
+    "illuminate/foundation": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/config": "*",
+        "illuminate/container": "*",
+        "illuminate/contracts": "*",
+        "illuminate/http": "*",
+        "illuminate/routing": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/foundation.zip",
+      "sha256": "53b1d7ab81107f0f7fd8ef2e0cbb3e12ba3f05280b36b24774e04dd7bd341277"
+    },
+    "illuminate/http": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/http.zip",
+      "sha256": "b719efedc160f54d571f5227e9736ee5a85845b458133bd20a49b7c3670a6b83"
+    },
+    "illuminate/pipeline": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/container": "*",
+        "illuminate/contracts": "*",
+        "illuminate/http": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/pipeline.zip",
+      "sha256": "7083e18fc2a9667ff737d304dedb9dd6bfe69c763e72b6fe2c2b998fa0e551a8"
+    },
+    "illuminate/routing": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/container": "*",
+        "illuminate/contracts": "*",
+        "illuminate/http": "*",
+        "illuminate/pipeline": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/routing.zip",
+      "sha256": "a4eab8a18e523facc7c3ea86b97625ce23786d44bcabe8fd8d56fd2793b7c2c9"
+    },
+    "illuminate/server": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/foundation": "*",
+        "illuminate/http": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/server.zip",
+      "sha256": "1010c093aaf05e31565bb10fa1e55b5cf2d3ad6b8b666dd90897a63e2f4efd81"
+    },
+    "illuminate/session": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/http": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/session.zip",
+      "sha256": "4b42547576055537ea78629d7395ed55d5b582e9c3ee884ec7fe4b973d6dd0e2"
+    },
+    "illuminate/support": {
+      "version": "1.0.0",
+      "require": {},
+      "dist": "dist/illuminate/support.zip",
+      "sha256": "1b5f2dc5035009b91f701c335f674408dc403c16fc615d99cd36bf36bbe7eb95"
+    },
+    "illuminate/validation": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/database": "*",
+        "illuminate/http": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/validation.zip",
+      "sha256": "9218c3d64dc86e8527b8dc363aeab89ba05e8a0485a56637a3d906a8baafb15a"
+    },
+    "illuminate/view": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/view.zip",
+      "sha256": "ff48db63133f81a1caa4202581fd12a333c37bcc941eaf4f725fe324bafe6887"
+    }
+  }
+}
