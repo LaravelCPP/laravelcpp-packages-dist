@@ -2,15 +2,24 @@
   "name": "laravelcpp/packages",
   "packages": {
     "illuminate/auth": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "require": {
         "illuminate/database": "*",
+        "illuminate/hashing": "*",
         "illuminate/http": "*",
         "illuminate/session": "*",
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/auth.zip",
-      "sha256": "244074d90468d230dfa43b2bb92c766721274b427ddf04313c0f3c6735a2049e"
+      "sha256": "106ccaa7329c04e89e42c8ff9de0f06f5f605248c0abeda6b8c343962310f40a"
+    },
+    "illuminate/cache": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/cache.zip",
+      "sha256": "0d6640adf033f674e462852dd0c5e29e28da54c28432758d5fdbecd8f13fce87"
     },
     "illuminate/config": {
       "version": "1.0.0",
@@ -57,6 +66,14 @@
       "dist": "dist/illuminate/foundation.zip",
       "sha256": "53b1d7ab81107f0f7fd8ef2e0cbb3e12ba3f05280b36b24774e04dd7bd341277"
     },
+    "illuminate/hashing": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/hashing.zip",
+      "sha256": "1be375573151cb572d7ebc95d1d899721c05257eedbb9d0cc322666d3530b79f"
+    },
     "illuminate/http": {
       "version": "1.0.0",
       "require": {
@@ -74,7 +91,7 @@
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/pipeline.zip",
-      "sha256": "7083e18fc2a9667ff737d304dedb9dd6bfe69c763e72b6fe2c2b998fa0e551a8"
+      "sha256": "f7c9ff4eebc607492e81f2a014231b2b871221626a411f347b3fad7747e3b8ae"
     },
     "illuminate/routing": {
       "version": "1.0.0",
@@ -105,13 +122,13 @@
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/session.zip",
-      "sha256": "4b42547576055537ea78629d7395ed55d5b582e9c3ee884ec7fe4b973d6dd0e2"
+      "sha256": "923669d9a90be246875f88cca330bc184bd312670a2940348bed7ee4654f2448"
     },
     "illuminate/support": {
       "version": "1.0.0",
       "require": {},
       "dist": "dist/illuminate/support.zip",
-      "sha256": "1b5f2dc5035009b91f701c335f674408dc403c16fc615d99cd36bf36bbe7eb95"
+      "sha256": "effe3de2a35e511cb4528146ea5815ada5dcb9c14547cfe67a12b1be4c1402cc"
     },
     "illuminate/validation": {
       "version": "1.0.0",
