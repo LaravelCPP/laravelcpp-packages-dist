@@ -2,7 +2,7 @@
   "name": "laravelcpp/packages",
   "packages": {
     "illuminate/auth": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "require": {
         "illuminate/database": "*",
         "illuminate/hashing": "*",
@@ -11,7 +11,7 @@
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/auth.zip",
-      "sha256": "106ccaa7329c04e89e42c8ff9de0f06f5f605248c0abeda6b8c343962310f40a"
+      "sha256": "d30d8351e75291509db44f0e203d594165e1353b5c9fd0ad5e9a196a863e9975"
     },
     "illuminate/cache": {
       "version": "1.0.0",
@@ -82,6 +82,17 @@
       "dist": "dist/illuminate/http.zip",
       "sha256": "b719efedc160f54d571f5227e9736ee5a85845b458133bd20a49b7c3670a6b83"
     },
+    "illuminate/jwt": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/auth": "*",
+        "illuminate/cache": "*",
+        "illuminate/hashing": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/jwt.zip",
+      "sha256": "392f1460062a1ca9dfbd9f42c8d05bab741d79a8bdb05204357367b919b0455f"
+    },
     "illuminate/pipeline": {
       "version": "1.0.0",
       "require": {
@@ -131,14 +142,14 @@
       "sha256": "effe3de2a35e511cb4528146ea5815ada5dcb9c14547cfe67a12b1be4c1402cc"
     },
     "illuminate/validation": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "require": {
         "illuminate/database": "*",
         "illuminate/http": "*",
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/validation.zip",
-      "sha256": "9218c3d64dc86e8527b8dc363aeab89ba05e8a0485a56637a3d906a8baafb15a"
+      "sha256": "bd8c3da88314673657f5500232ffdf100af072d6be0371f1197b1325d2791a37"
     },
     "illuminate/view": {
       "version": "1.0.0",
