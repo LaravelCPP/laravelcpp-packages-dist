@@ -46,12 +46,12 @@
       "sha256": "a85fc449e86117f1de828ec4bf782f0bd13df7a67d9a1e89490da6c0bacf3143"
     },
     "illuminate/database": {
-      "version": "1.0.0",
+      "version": "1.2.0",
       "require": {
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/database.zip",
-      "sha256": "2b1d57f0548f62886ec8f0a28fd7fe28e8a90194e83864e205913973ca40b0ea"
+      "sha256": "4df11bcd081226e8bc0f283aa664157306dff367603d5863fdea4c864852fb36"
     },
     "illuminate/foundation": {
       "version": "1.0.0",
