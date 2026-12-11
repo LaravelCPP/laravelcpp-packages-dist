@@ -51,7 +51,7 @@
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/database.zip",
-      "sha256": "4df11bcd081226e8bc0f283aa664157306dff367603d5863fdea4c864852fb36"
+      "sha256": "d523a27e2bd5bfe8e65de1fbdc72ced9d92c73bb692124ae9373fb1b97eac7bf"
     },
     "illuminate/foundation": {
       "version": "1.0.0",
