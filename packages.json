@@ -51,7 +51,7 @@
         "illuminate/support": "*"
       },
       "dist": "dist/illuminate/database.zip",
-      "sha256": "d523a27e2bd5bfe8e65de1fbdc72ced9d92c73bb692124ae9373fb1b97eac7bf"
+      "sha256": "4935b947918f3fd22c6cde6759dcbe57a33c31c7028236dc25dc96e2b10625f5"
     },
     "illuminate/foundation": {
       "version": "1.0.0",
@@ -104,6 +104,16 @@
       "dist": "dist/illuminate/pipeline.zip",
       "sha256": "f7c9ff4eebc607492e81f2a014231b2b871221626a411f347b3fad7747e3b8ae"
     },
+    "illuminate/queue": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/cache": "*",
+        "illuminate/database": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/queue.zip",
+      "sha256": "74f209871cb041197e8821d167f744d7ec358e3d869dac4fc55206081bbe5144"
+    },
     "illuminate/routing": {
       "version": "1.0.0",
       "require": {
@@ -115,6 +125,15 @@
       },
       "dist": "dist/illuminate/routing.zip",
       "sha256": "a4eab8a18e523facc7c3ea86b97625ce23786d44bcabe8fd8d56fd2793b7c2c9"
+    },
+    "illuminate/schedule": {
+      "version": "1.0.0",
+      "require": {
+        "illuminate/cache": "*",
+        "illuminate/support": "*"
+      },
+      "dist": "dist/illuminate/schedule.zip",
+      "sha256": "a60206f8e2bbbc2bf84b7dd845b3f39841ed47d24288838edd900239030f33f3"
     },
     "illuminate/server": {
       "version": "1.0.0",
